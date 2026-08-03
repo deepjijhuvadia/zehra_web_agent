@@ -1,0 +1,3 @@
+browser-use
+python-dotenv
+playwright
